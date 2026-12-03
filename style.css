@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.headphones {
+
+    width: calc(100% - 32px);
+    max-width: 474px;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid gray;
+    padding: 8px;
+    display: flex;
+    gap: 8px;
+    margin: clamp(24px, 12vh, 200px) auto 24px;
+
+    .poto {
+        flex: 0 0 50%;
+        width: 50%;
+        height: 190px;
+        min-width: 0;
+        border-radius: 4px;
+        padding: 7px 17px 7px 17px;
+        /* background-color: rgb(218, 218, 218); */
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+    }
+
+    .info {
+        min-width: 0;
+
+        .text {
+            h1 {
+                font-family: Archivo;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 20px;
+                line-height: 28px;
+                vertical-align: middle;
+
+            }
+
+        }
+
+        .mini_buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 6px;
+
+            .mini {
+                border: none;
+                color: #ffffff;
+                min-height: 24px;
+                background-color: rgba(102, 102, 102, 1);
+                border-radius: 4px;
+                padding: 4px 9px;
+                font-family: Archivo;
+                font-weight: 500;
+                font-size: 11px;
+                line-height: 14px;
+                white-space: nowrap;
+            }
+        }
+
+    }
+
+    .mini_text {
+        p {
+            font-family: Archivo;
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 20px;
+            letter-spacing: 0%;
+            vertical-align: middle;
+            margin-top: 10px;
+
+        }
+    }
+
+    .buttons {
+        display: flex;
+        gap: 8px;
+        margin-top: 5px;
+
+        .nigga {
+            flex: 1;
+            min-width: 0;
+            height: 32px;
+            border-radius: 4px;
+            border: none;
+            background-color: black;
+            color: aliceblue;
+            padding: 6px 8px;
+            font-family: Archivo;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 10px;
+            line-height: 20px;
+            vertical-align: middle;
+
+        }
+
+        .white {
+            flex: 1;
+            min-width: 0;
+            height: 32px;
+            border-radius: 4px;
+            border: 1px solid black;
+            color: rgb(0, 0, 0);
+            background-color: #FFFFFF;
+            padding: 6px 8px;
+            font-family: Archivo;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 10px;
+            line-height: 20px;
+            vertical-align: middle;
+        }
+    }
+
+
+}
+
+@media (max-width: 560px) {
+    .headphones {
+        flex-direction: column;
+
+        .poto {
+            flex: none;
+            width: 100%;
+            height: clamp(180px, 55vw, 260px);
+        }
+    }
+}
